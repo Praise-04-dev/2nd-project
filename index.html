@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Form</title>
+    <link rel="stylesheet" href="Contact_form.css">
+</head>
+<body>
+<div style="background-color: white; width: 720px; height: 900px; margin: 0 auto; padding: 1.5rem; border-radius: 12px;">
+   <div >
+     <h1>
+     Contact Us
+     </h1>
+    </div>
+    <div style="display: flex; gap: 1;">
+      <div style="flex: 1;">
+         <label for="First name">First Name <span>*</span></label>
+         <p><input type="text" id="First name" name="First name" required ></p>
+        
+       </div>
+      <div style="flex: 1;">
+          <label  for="Last name">Last Name <span>*</span></label>
+          <p><input  type="text" id="Last name" name="Last name" required ></p>
+          
+       </div>
+    </div>
+    <div>
+      <label for="Email Address">Email Address <span>*</span></label>
+      <p><input type="email" id="Email Address" name="Email" required style="height: 50px; width: 700px;border-radius: 5px; border-color:hsl(148, 38%, 91%);"></p>
+      
+       </div>
+    <div style="display: grid; grid-template-rows: 1fr 1fr; gap: 2px;">
+        <label for="Query Type">Query Type <span>*</span></label>
+       <div>
+        <label for="Query Type" style="flex: 1;  gap: 0.75rem; border: 1px solid hsl(148, 38%, 91%); border-radius: 8px; padding: 0.75rem 5rem; margin-right: 30px;">
+          <input type="radio" name="query" value="general" id="Query Type">General Enquiry
+        </label>
+        <label for="Query Type" style="flex: 1;  gap: 0.75rem; border: 1px solid hsl(148, 38%, 91%); border-radius: 8px; padding: 0.75rem 5rem; margin-left: 30px;">
+            <input type="radio" name="query" value="support"id="Query Type"> Support Request 
+        </label>
+        
+       </div>
+    </div>
+    <div >
+        <label for="Message">Message <span>*</span></label>
+          <p><textarea id="Message" name="Message" required style="height: 80px; width: 700px;border-radius: 5px; border-color:hsl(148, 38%, 91%); "></textarea></p>
+       
+    </div>
+    <div>
+        <input type="checkbox" id="consent" name="consent" required>
+        <label for="consent"> I consent to being contacted by the team <span>*</span></label> 
+        
+    </div>
+    <div style="text-align: center; padding: 10px;" >
+        <button type="submit" style="border: none;">Submit</button>
+    </div>
+</div>
+</body>
+</html>
