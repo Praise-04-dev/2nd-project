@@ -7,19 +7,19 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<form style="background-color: white; width: 720px; height: 900px; margin: 0 auto; padding: 1.5rem; border-radius: 12px;" id="contactForm">
+<form id="contactForm">
    <div >
      <h1>
      Contact Us
      </h1>
     </div>
-    <div style="display: flex; gap: 1;">
-      <div style="flex: 1;">
+    <div class="row">
+      <div class="col">
          <label for="firstname">First Name <span>*</span></label>
          <p><input type="text" id="firstname" name="First name" required ></p>
         
        </div>
-      <div style="flex: 1;">
+      <div class="col">
           <label  for="lastname">Last Name <span>*</span></label>
           <p><input  type="text" id="lastname" name="Last name" required ></p>
           
@@ -27,24 +27,22 @@
     </div>
     <div>
       <label for="emailaddress">Email Address <span>*</span></label>
-      <p><input type="email" id="emailaddress" name="Email" required style="height: 50px; width: 700px;border-radius: 5px; border-color:hsl(148, 38%, 91%);"></p>
-      
+      <p><input type="email" id="emailaddress" name="Email" required class="fullwidth"></p>
        </div>
-    <div style="display: grid; grid-template-rows: 1fr 1fr; gap: 2px;">
-        <label for="Query Type">Query Type <span>*</span></label>
-       <div>
-        <label for="querytype" style="flex: 1;  gap: 0.75rem; border: 1px solid hsl(148, 38%, 91%); border-radius: 8px; padding: 0.75rem 5rem; margin-right: 30px;">
-          <input type="radio" name="query" value="general" id="querytype">General Enquiry
+    <div class="query-type">
+      <label for="Query Type">Query Type <span>*</span></label>
+       <div class="query-options">
+        <label for="querytype" class="query-option">
+          <input type="radio" name="query" value="general" id="querytype"> General Enquiry
         </label>
-        <label for="support" style="flex: 1;  gap: 0.75rem; border: 1px solid hsl(148, 38%, 91%); border-radius: 8px; padding: 0.75rem 5rem; margin-left: 30px;">
-            <input type="radio" name="query" value="support"id="support"> Support Request 
+        <label for="support" class="query-option">
+            <input type="radio" name="query" value="support" id="support"> Support Request
         </label>
-        
        </div>
     </div>
     <div >
         <label for="message">Message <span>*</span></label>
-          <p><textarea id="message" name="Message" required style="height: 80px; width: 700px;border-radius: 5px; border-color:hsl(148, 38%, 91%); "></textarea></p>
+          <p><textarea id="message" name="Message" required class="fullwidth"></textarea></p>
        
     </div>
     <div>
@@ -52,8 +50,8 @@
         <label for="consent"> I consent to being contacted by the team <span>*</span></label> 
         
     </div>
-    <div style="text-align: center; padding: 10px;" >
-        <button type="submit" style="border: none;">Submit</button>
+    <div class="submit-wrap">
+      <button type="submit">Submit</button>
     </div>
 </form>
 
